@@ -1,0 +1,215 @@
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.admin-dashboard h1 {
+  color: var(--primary-color);
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid var(--border-color);
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 12px 24px;
+  background: transparent;
+  color: #636e72;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tab:hover {
+  color: var(--primary-color);
+}
+
+.tab.active {
+  color: var(--primary-color);
+  border-bottom-color: var(--primary-color);
+}
+
+.tab-content {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.stat-card {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h3 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* Tables */
+.users-table,
+.events-table {
+  margin-top: 20px;
+}
+
+.users-table h2,
+.events-table h2 {
+  color: var(--dark-color);
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: var(--light-color);
+}
+
+th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--dark-color);
+  border-bottom: 2px solid var(--border-color);
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Status Badges */
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status.active {
+  background-color: #e0ffe0;
+  color: var(--secondary-color);
+}
+
+.status.blocked {
+  background-color: #ffe0e0;
+  color: var(--danger-color);
+}
+
+.status.pending {
+  background-color: #fff4e0;
+  color: #d97706;
+}
+
+.status.approved {
+  background-color: #e0ffe0;
+  color: var(--secondary-color);
+}
+
+.status.rejected {
+  background-color: #ffe0e0;
+  color: var(--danger-color);
+}
+
+/* Action Buttons */
+.approve-btn,
+.reject-btn,
+.block-btn,
+.unblock-btn {
+  padding: 8px 16px;
+  margin-right: 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.approve-btn {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.approve-btn:hover {
+  background-color: #00a876;
+}
+
+.reject-btn,
+.block-btn {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.reject-btn:hover,
+.block-btn:hover {
+  background-color: #c71f0f;
+}
+
+.unblock-btn {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.unblock-btn:hover {
+  background-color: #5f4fd1;
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: 10px;
+  }
+}
